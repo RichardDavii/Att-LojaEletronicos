@@ -1,0 +1,95 @@
+/* =========================
+   BANNER / CARROSSEL
+   ========================= */
+
+.banner {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  height: 380px;
+  margin: 30px auto;
+
+  background-color: #e3f2fd;
+  border-radius: 26px;
+  overflow: hidden;
+
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.18);
+}
+
+/* Imagem principal */
+.bannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition: opacity 0.6s ease-in-out;
+}
+
+/* =========================
+   BOTÕES (SETAS)
+   ========================= */
+
+.seta {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 46px;
+  height: 46px;
+
+  border: none;
+  border-radius: 50%;
+
+
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.seta:hover {
+  transform: translateY(-50%) scale(1.08);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.35);
+}
+
+.seta:active {
+  transform: translateY(-50%) scale(0.96);
+}
+
+/* Posições */
+.esquerda {
+  left: 18px;
+}
+
+.direita {
+  right: 18px;
+}
+
+/* =========================
+   RESPONSIVO
+   ========================= */
+
+@media (max-width: 768px) {
+  .banner {
+    height: 260px;
+    border-radius: 18px;
+  }
+
+  .seta {
+    width: 38px;
+    height: 38px;
+    font-size: 18px;
+  }
+}
