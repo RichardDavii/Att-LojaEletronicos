@@ -1,11 +1,11 @@
 import { useState } from "react"
-import type produto from "../Schema/Produto";
+import type { produto } from "../Schema/Produto";
 import produtos from "../Produtos";
 import Img from "../images/ProdutoImg.jpg";
 import "../css/BuscaProdutos.css"
 import type ChildProps from "../Schema/ChildProps";
 
-export default function BuscaProdutos(props:ChildProps) {
+export default function BuscaProdutos(props: ChildProps) {
 
 
 
@@ -22,9 +22,8 @@ export default function BuscaProdutos(props:ChildProps) {
         setProdutosFilter(produtos.filter((elem) => elem.nome.toUpperCase().includes(PRODUTODIGITADO)));
 
     }
-
-    const redirecionarPaginaProduto = async (i:number) => {
-        localStorage.setItem("paginaProd", JSON.stringify(produtos[i]))
+    const redirecionarPaginaProduto = async (i: number) => {
+        sessionStorage.setItem("paginaProd", JSON.stringify(produtos[i]))
         props.setAba(4);
     }
 
@@ -46,7 +45,7 @@ export default function BuscaProdutos(props:ChildProps) {
                             <p className="nomeProd">{elem.nome}</p>
                             <p className="precoProd">R${elem.preco.toFixed(2)}</p>
                             <p className="descricaoProd" >{elem.desc}</p>
-                            <button onClick={()=> redirecionarPaginaProduto(i)}>View</button>
+                            <button onClick={() => redirecionarPaginaProduto(i)}>View</button>
                         </div>
                     )
                 })}

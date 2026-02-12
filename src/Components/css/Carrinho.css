@@ -1,0 +1,134 @@
+/* =========================
+   CONTAINER PRINCIPAL
+   ========================= */
+
+.divCarrinho {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+}
+
+/* =========================
+   BOTÃO LIMPAR (TOPO DIREITA)
+   ========================= */
+
+.divLimparCarrinho {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.btnLimpar {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px;
+
+  background: linear-gradient(135deg, #ef5350, #e53935);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow: 0 6px 16px rgba(229, 57, 53, 0.35);
+  transition: 0.25s ease;
+}
+
+.btnLimpar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(229, 57, 53, 0.45);
+}
+
+/* =========================
+   LISTA DE PRODUTOS
+   ========================= */
+
+.produtosCarrinho {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CARD DO PRODUTO */
+
+.produtoCarrinho {
+  display: grid;
+  grid-template-columns: 100px 1fr auto auto auto;
+  align-items: center;
+  gap: 20px;
+
+  background-color: #f5faff;
+  padding: 18px 24px;
+
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* IMAGEM */
+
+.divImgProduto img {
+  width: 90px;
+  height: 90px;
+  object-fit: contain;
+
+  background-color: #e3f2fd;
+  padding: 10px;
+  border-radius: 14px;
+}
+
+/* TEXTOS */
+
+.nomeProduto {
+  font-weight: 600;
+  color: #0d47a1;
+}
+
+.valorProduto {
+  font-weight: bold;
+  color: #1565c0;
+}
+
+.quantidadeProduto {
+  font-weight: 500;
+  color: #455a64;
+}
+
+/* BOTÃO REMOVER */
+
+.btnRemover {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 20px;
+
+  background-color: #eeeeee;
+  cursor: pointer;
+  font-size: 14px;
+
+  transition: 0.2s ease;
+}
+
+.btnRemover:hover {
+  background-color: #e57373;
+  color: white;
+}
+
+/* =========================
+   SIDEBAR SUBTOTAL
+   ========================= */
+
+.infoValor {
+  background-color: #f5faff;
+  padding: 30px;
+
+  border-radius: 20px;
+  height: fit-content;
+
+  font-size: 20px;
+  font-weight: bold;
+  color: #0d47a1;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}

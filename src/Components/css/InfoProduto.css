@@ -1,0 +1,130 @@
+/* =========================
+   CONTAINER PRINCIPAL
+   ========================= */
+
+.produto {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+
+  display: flex;
+  gap: 60px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   IMAGEM
+   ========================= */
+
+.imgProduto {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.imgProduto img {
+  width: 100%;
+  max-width: 450px;
+  height: 420px;
+
+  object-fit: contain;
+
+  background-color: #f5faff;
+  padding: 30px;
+
+  border-radius: 24px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================
+   INFORMAÇÕES
+   ========================= */
+
+.infoProduto {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Nome */
+.infoProduto p:nth-child(1) {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0d47a1;
+}
+
+/* Preço */
+.infoProduto p:nth-child(2) {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1565c0;
+}
+
+/* Descrição */
+.infoProduto p:nth-child(3) {
+  font-size: 16px;
+  color: #546e7a;
+  line-height: 1.6;
+}
+
+/* =========================
+   BOTÃO CARRINHO
+   ========================= */
+
+.infoProduto button {
+  margin-top: 20px;
+  padding: 16px;
+
+  width: 250px;
+
+  border: none;
+  border-radius: 35px;
+
+  font-size: 16px;
+  font-weight: 600;
+
+  cursor: pointer;
+  color: white;
+
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+
+  box-shadow: 0 8px 20px rgba(30, 136, 229, 0.35);
+
+  transition: 0.3s ease;
+}
+
+.infoProduto button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(30, 136, 229, 0.45);
+}
+
+.infoProduto button:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+   RESPONSIVO
+   ========================= */
+
+@media (max-width: 900px) {
+  .produto {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .imgProduto img {
+    height: 320px;
+  }
+
+  .infoProduto {
+    align-items: center;
+    text-align: center;
+  }
+
+  .infoProduto button {
+    width: 100%;
+    max-width: 300px;
+  }
+}

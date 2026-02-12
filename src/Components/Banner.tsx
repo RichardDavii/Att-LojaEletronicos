@@ -20,7 +20,7 @@ export default function Banner() {
     return (
         <div className="banner">
 
-            <button className="seta esquerda" onClick={() => verificaNumImg(numImg - 1)}>&#10094;</button>
+            <button style={{background:"none"}} className="seta esquerda" onClick={() => verificaNumImg(numImg - 1)}>&#10094;</button>
 
             <img
                 src={imgs[numImg]}
@@ -28,7 +28,7 @@ export default function Banner() {
                 className="bannerImg"
             />
 
-            <button className="seta direita" onClick={() => verificaNumImg(numImg + 1)}>&#10095;</button>
+            <button className="seta direita" style={{background:"none"}} onClick={() => verificaNumImg(numImg + 1)}>&#10095;</button>
 
         </div>
     )
